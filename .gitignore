@@ -5,6 +5,7 @@
 
 # Python
 .venv/
+.venv-demo/
 env/
 __pycache__/
 *.pyc
@@ -21,3 +22,7 @@ checkpoints/
 # SLURM logs (keep the folder)
 logs/*
 !logs/.gitkeep
+
+# Local-only docs (not uploaded)
+docs/video_script.pdf
+docs/video_script_6min.pdf
