@@ -1,4 +1,4 @@
-# GP1 — From Words to Worlds: Image Captioning with a Frozen CLIP Encoder and a GPT-2 Decoder
+# From Words to Worlds: Image Captioning with a Frozen CLIP Encoder and a GPT-2 Decoder
 
 IE 7615 Deep Learning for AI — Generative Project. Team: Zhiming Hu, Wan Luo.
 
@@ -90,8 +90,8 @@ On the NEU Explorer HPC cluster (paths in `slurm/env.sh`):
 
 ```bash
 git clone git@github.com:DeepLearningNEU/GAN.git && cd GAN
-sbatch slurm/setup_env.sbatch      # conda env at ~/gp1_env (Python 3.11, CUDA 12.1 PyTorch)
-sbatch slurm/prepare_data.sbatch   # COCO -> /scratch/$USER/gp1/data
+sbatch slurm/setup_env.sbatch      # conda env (Python 3.11, CUDA 12.1 PyTorch); path set in slurm/env.sh
+sbatch slurm/prepare_data.sbatch   # COCO -> the data folder on /scratch set in slurm/env.sh
 sbatch slurm/m1_gpu.sbatch         # M1: embedding notebook + Stable Diffusion samples
 sbatch slurm/m2_gpu.sbatch         # M2: CLIP features, both captioners, decoding study (~1.5 h on a P100)
 sbatch slurm/m3_gpu.sbatch prefix  # M3: full / LoRA / frozen GPT-2 + evaluation (also run with: cross)
